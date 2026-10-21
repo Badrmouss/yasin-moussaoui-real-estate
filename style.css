@@ -1352,6 +1352,7 @@ em {
   height: auto;
   max-height: 46px;
   object-fit: contain;
+  margin-left: -10px;
 }
 
 /* Mobile logo sizes */
