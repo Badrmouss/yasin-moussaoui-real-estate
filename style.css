@@ -1322,3 +1322,56 @@ em {
   }
 
 }
+
+/* =========================================
+   YASIN + EXP REALTY HEADER LOGOS
+========================================= */
+
+.brand-logos {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-logos .ym-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.brand-logos .brand-divider {
+  width: 1px;
+  height: 38px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.brand-logos .exp-logo {
+  width: 90px;
+  height: auto;
+  max-height: 46px;
+  object-fit: contain;
+}
+
+/* Mobile logo sizes */
+
+@media (max-width: 600px) {
+  .brand-logos {
+    gap: 10px;
+  }
+
+  .brand-logos .ym-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-logos .brand-divider {
+    height: 30px;
+  }
+
+  .brand-logos .exp-logo {
+    width: 72px;
+    max-height: 38px;
+  }
+}
